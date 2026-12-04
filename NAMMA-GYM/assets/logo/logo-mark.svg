@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-hidden="true">
+  <rect x="2" y="2" width="60" height="60" rx="4" fill="#151515" stroke="#FF6B00" stroke-width="2.5"/>
+  <!-- Stylized athletic N / barbell plate geometry -->
+  <path d="M16 46V18H22.5L38 37.5V18H44.5V46H38L22.5 26.5V46H16Z" fill="#FFFFFF"/>
+  <rect x="47" y="18" width="4" height="28" fill="#FF6B00"/>
+  <rect x="13" y="18" width="2.5" height="28" fill="#FF6B00"/>
+</svg>
